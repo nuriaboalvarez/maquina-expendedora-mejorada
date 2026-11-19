@@ -100,4 +100,15 @@ public class MaquinaExpendedoraMejorada {
         balanceClienteActual = 0;
         return cantidadDeDineroADevolver;
     } 
+    
+     /**
+     * Permite vaciar el dinero que hay en la máquina
+     */
+    public int vaciarDineroDeLaMaquina() {
+        int cantidadDineroVaciado;
+        cantidadDineroVaciado = totalDineroAcumulado + balanceClienteActual;
+        totalDineroAcumulado = 0;
+        balanceClienteActual = 0;
+        return cantidadDineroVaciado;
+    }
 }
