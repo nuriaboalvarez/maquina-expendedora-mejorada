@@ -32,6 +32,13 @@ public class MaquinaExpendedoraMejorada {
         totalDineroAcumulado = 0;
     }
     
+    public MaquinaExpendedoraMejorada (int precioDelBillete) {
+        precioBillete = precioDelBillete;
+        balanceClienteActual = 0;
+        totalDineroAcumulado = 0;
+        estacionOrigen = "Leon";
+        estacionDestino = "Burgos";
+    }
     /**
      * Devuelve el precio del billete
      */
