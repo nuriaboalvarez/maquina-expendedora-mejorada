@@ -28,6 +28,8 @@ public class MaquinaExpendedoraMejorada {
         precioBillete = 20;
         estacionOrigen = "Leon";
         estacionDestino = "Burgos";
+        balanceClienteActual = 0;
+        totalDineroAcumulado = 0;
     }
     
     /**
