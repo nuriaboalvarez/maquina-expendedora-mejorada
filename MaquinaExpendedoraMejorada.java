@@ -10,7 +10,7 @@ public class MaquinaExpendedoraMejorada {
     private String estacionOrigen;
     // El destino del billete
     private String estacionDestino;
-
+    
     /**
      * Crea una maquina expendedora de billetes de tren con el 
      * precio del billete y el origen y destino dados. Se asume que el precio
@@ -23,7 +23,13 @@ public class MaquinaExpendedoraMejorada {
         estacionOrigen = origen;
         estacionDestino = destino;
     }
-
+    
+    public MaquinaExpendedoraMejorada() {
+        precioBillete = 20;
+        estacionOrigen = "Leon";
+        estacionDestino = "Burgos";
+    }
+    
     /**
      * Devuelve el precio del billete
      */
