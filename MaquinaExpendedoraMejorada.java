@@ -106,9 +106,15 @@ public class MaquinaExpendedoraMejorada {
      */
     public int vaciarDineroDeLaMaquina() {
         int cantidadDineroVaciado;
-        cantidadDineroVaciado = totalDineroAcumulado + balanceClienteActual;
-        totalDineroAcumulado = 0;
-        balanceClienteActual = 0;
+        if (balanceClienteActual == 0) {
+            cantidadDineroVaciado = totalDineroAcumulado;
+        }
+        else {
+            System.out.println("######################");
+            System.out.println("¡ERROR! Hay una operación en curso.");
+            System.out.println("######################");
+            cantidadDineroVaciado = -1;
+        }
         return cantidadDineroVaciado;
     }
 }
