@@ -119,14 +119,10 @@ public class MaquinaExpendedoraMejorada {
     }
     
      public int getNumeroBilletesVendidos() {
-        int numeroBilletesVendidos;
-        numeroBilletesVendidos = totalDineroAcumulado / precioBillete;
-        return numeroBilletesVendidos;
+        return totalDineroAcumulado / precioBillete;
     }
     
     public void imprimirNumeroBilletesVendidos() {
-        int numeroBilletesVendidos;
-        numeroBilletesVendidos = totalDineroAcumulado / precioBillete;
-        System.out.println(numeroBilletesVendidos + " Billetes vendidos hasta ahora.");
+        System.out.println(totalDineroAcumulado / precioBillete + " Billetes vendidos hasta ahora.");
     }
 }
