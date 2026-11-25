@@ -113,8 +113,20 @@ public class MaquinaExpendedoraMejorada {
             System.out.println("######################");
             System.out.println("¡ERROR! Hay una operación en curso.");
             System.out.println("######################");
-            cantidadDineroVaciado = -1;
+            cantidadDineroVaciado = -1; 
         }
         return cantidadDineroVaciado;
+    }
+    
+     public int getNumeroBilletesVendidos() {
+        int numeroBilletesVendidos;
+        numeroBilletesVendidos = totalDineroAcumulado / 20;
+        return numeroBilletesVendidos;
+    }
+    
+    public void imprimirNumeroBilletesVendidos() {
+        int numeroBilletesVendidos;
+        numeroBilletesVendidos = totalDineroAcumulado / 20;
+        System.out.println(numeroBilletesVendidos + " Billetes vendidos hasta ahora.");
     }
 }
